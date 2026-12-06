@@ -1,94 +1,187 @@
 # 🩺 Diabetes Risk Assessment System
 
-An intelligent Machine Learning powered healthcare screening platform designed to estimate an individual's diabetes risk using clinical, lifestyle, and health-related indicators. The system leverages an ensemble of Machine Learning and Deep Learning models to provide accurate risk assessment, personalized recommendations, and interactive health analytics.
+An intelligent, machine learning-powered healthcare screening platform designed to estimate an individual's diabetes risk using clinical, lifestyle, and health-related indicators.
+
+The system leverages an ensemble of Machine Learning and Deep Learning models to provide risk assessment, personalized recommendations, and interactive health analytics.
+
+## 🌐 Live Demo
+
+- **Web Application:** [DiaRisk – Diabetes Risk Assessment](https://diariskdiabetes.netlify.app/)
+- **Backend API:** FastAPI
+- **API Documentation:** Available through the backend `/docs` endpoint.
 
 ---
 
 ## 📌 Project Overview
 
-Diabetes is one of the fastest-growing chronic diseases worldwide. Early identification of high-risk individuals can significantly improve preventive care and health outcomes.
+Diabetes is one of the fastest-growing chronic diseases worldwide. Early identification of individuals at potential risk can support preventive care and improve health awareness.
 
-This web-based clinical decision support system analyzes user health information and predicts diabetes risk using an ensemble of:
-- **Random Forest**
-- **XGBoost**
-- **Artificial Neural Network (ANN)**
+DiaRisk is a web-based screening and clinical decision-support project that analyzes user-provided health information and estimates diabetes risk using an ensemble of:
 
-The platform combines modern web technologies with advanced machine learning techniques to provide real-time risk predictions and actionable health recommendations.
+- Random Forest
+- XGBoost
+- Artificial Neural Network (ANN)
+
+The platform combines modern web technologies with machine learning techniques to generate risk predictions, visualize results, and provide actionable health recommendations.
 
 ---
 
 ## 🎯 Objectives
 
-- Predict diabetes risk using patient health indicators.
-- Assist users in identifying potential risk factors.
-- Provide personalized health recommendations.
-- Visualize model outputs and analytics in an intuitive dashboard.
-- Demonstrate practical application of Machine Learning in healthcare.
+- Estimate diabetes risk using relevant health indicators.
+- Help users understand potential risk factors.
+- Provide personalized lifestyle and preventive healthcare recommendations.
+- Visualize prediction results and analytics through an interactive dashboard.
+- Demonstrate the practical application of machine learning in healthcare screening.
 
 ---
 
 ## 🚀 Key Features
 
-### Health Screening Portal
-- Multi-step health assessment form
-- User-friendly data collection workflow
-- Real-time health profile evaluation
+### 🩺 Health Screening Portal
 
-### Ensemble Machine Learning Prediction
-- Random Forest Classifier
-- XGBoost Classifier
-- Artificial Neural Network (ANN)
-- Combined ensemble-based risk scoring
+- Multi-step health assessment form.
+- User-friendly health information collection.
+- Evaluation of health-related indicators.
 
-### Risk Analysis Dashboard
-- Diabetes risk score visualization
-- Risk categorization (Low / Moderate / High)
-- Model contribution breakdown
-- Key risk factor identification
+### 🤖 Ensemble Machine Learning Prediction
 
-### Personalized Recommendations
-- Lifestyle improvement suggestions
-- Preventive healthcare guidance
-- Risk reduction recommendations
+- Random Forest Classifier.
+- XGBoost Classifier.
+- Artificial Neural Network (ANN).
+- Combined ensemble-based risk scoring.
 
-### Modern User Experience
-- Responsive design
-- Dark Mode support
-- Interactive visualizations
-- Professional healthcare dashboard
+### 📊 Risk Analysis Dashboard
+
+- Diabetes risk score visualization.
+- Risk categorization: Low, Moderate, and High.
+- Model-wise prediction breakdown.
+- Identification of relevant risk contributors.
+
+### 💡 Personalized Recommendations
+
+- Lifestyle improvement suggestions.
+- Preventive healthcare guidance.
+- Recommendations aimed at reducing potential risk factors.
+
+### 🎨 Modern User Experience
+
+- Responsive user interface.
+- Dark mode support.
+- Interactive charts and visualizations.
+- Clean healthcare-oriented dashboard.
 
 ---
 
 ## 🏗️ System Architecture
 
 ```text
-User Input
-     │
-     ▼
-React Frontend
-     │
-     ▼
-FastAPI Backend
-     │
-     ▼
-Data Preprocessing
-     │
-     ▼
-Ensemble Prediction Engine
- ┌─────────────┬─────────────┬─────────────┐
- │ Random      │  XGBoost    │    ANN      │
- │ Forest      │  Model      │  Model      │
- └─────────────┴─────────────┴─────────────┘
-     │
-     ▼
-Risk Aggregation
-     │
-     ▼
-Risk Score + Recommendations
-     │
-     ▼
-Results Dashboard
-🧠 Machine Learning PipelineDatasetBehavioral Risk Factor Surveillance System (BRFSS)Source: CDC BRFSS SurveyYears: 2023 & 2024Records Used: ~80,000 after preprocessingDomain: Healthcare & Disease Risk PredictionFeatures UsedAge GroupGenderBMIGeneral Health StatusPhysical Health DaysMental Health DaysSmoking StatusAlcohol ConsumptionExercise StatusHeart Disease HistoryStroke HistoryPersonal Doctor AvailabilityMedical Checkup StatusData PreprocessingMissing value handlingFeature encodingData normalization/scalingFeature selectionDataset balancing and cleaning🤖 Models UsedRandom Forest: A tree-based ensemble learning algorithm that combines multiple decision trees to improve prediction stability and reduce overfitting.XGBoost: A gradient boosting framework optimized for performance, speed, and predictive accuracy on structured healthcare data.Artificial Neural Network (ANN): A deep learning model capable of capturing complex nonlinear relationships between health indicators and diabetes risk.Ensemble Prediction: Predictions from all three models are combined to generate a robust final risk score.💻 Technology StackCategoryTechnologiesFrontendReact.js, Vite, Tailwind CSS, Recharts, Lucide ReactBackendFastAPI, Python, Pydantic, UvicornMachine LearningScikit-Learn, XGBoost, TensorFlow / Keras, NumPy, PandasDevelopment ToolsGit, GitHub, VS CodeDeploymentNetlify / Vercel (Frontend), Render (Backend)📂 Project StructurePlaintextDiabetes-Risk-Assessment/
+             User Input
+                 |
+                 ▼
+          React Frontend
+                 |
+                 ▼
+          FastAPI Backend
+                 |
+                 ▼
+         Data Preprocessing
+                 |
+                 ▼
+      Ensemble Prediction Engine
+                 |
+        ┌────────┼────────┐
+        ▼        ▼        ▼
+   Random     XGBoost    ANN
+   Forest      Model    Model
+        └────────┼────────┘
+                 |
+                 ▼
+         Risk Aggregation
+                 |
+                 ▼
+      Risk Score & Recommendations
+                 |
+                 ▼
+         Results Dashboard
+```
+
+---
+
+## 🧠 Machine Learning Pipeline
+
+### Dataset
+
+| Attribute | Details |
+|---|---|
+| Dataset | Behavioral Risk Factor Surveillance System (BRFSS) |
+| Source | Centers for Disease Control and Prevention (CDC) |
+| Years | 2023 and 2024 |
+| Records | Approximately 80,000 after preprocessing |
+| Domain | Healthcare and Disease Risk Prediction |
+
+### Features Used
+
+- Age Group
+- Gender
+- BMI
+- General Health Status
+- Physical Health Days
+- Mental Health Days
+- Smoking Status
+- Alcohol Consumption
+- Exercise Status
+- Heart Disease History
+- Stroke History
+- Personal Doctor Availability
+- Medical Checkup Status
+
+### Data Preprocessing
+
+- Missing value handling.
+- Feature encoding.
+- Data normalization and scaling where applicable.
+- Feature selection.
+- Dataset cleaning and preparation.
+- Class balancing, where applicable.
+
+### Models Used
+
+**Random Forest**
+
+A tree-based ensemble learning algorithm that combines multiple decision trees to improve prediction stability and reduce overfitting.
+
+**XGBoost**
+
+A gradient boosting framework designed for efficient and accurate prediction on structured datasets.
+
+**Artificial Neural Network (ANN)**
+
+A neural network model capable of learning complex nonlinear relationships between health indicators and diabetes risk.
+
+**Ensemble Prediction**
+
+The predictions generated by the individual models are combined to produce the final risk score.
+
+---
+
+## 💻 Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, Vite, Tailwind CSS, Recharts, Lucide React |
+| Backend | FastAPI, Python, Pydantic, Uvicorn |
+| Machine Learning | Scikit-learn, XGBoost, TensorFlow / Keras |
+| Data Processing | NumPy, Pandas |
+| Deployment | Netlify (Frontend), Render (Backend) |
+| Development Tools | Git, GitHub, VS Code |
+
+---
+
+## 📂 Project Structure
+
+```text
+Diabetes-Risk-Assessment/
 │
 ├── frontend/
 │   ├── src/
@@ -107,12 +200,104 @@ Results Dashboard
 │
 ├── README.md
 └── DEPLOYMENT.md
-⚙️ Installation Guide1. Clone RepositoryBashgit clone [https://github.com/gourxv1609/Diabetes-Risk-Assessment.git](https://github.com/gourxv1609/Diabetes-Risk-Assessment.git)
+```
+
+---
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/gourxv1609/Diabetes-Risk-Assessment.git
+
 cd Diabetes-Risk-Assessment
-2. Frontend SetupBashcd frontend
+```
+
+### 2. Frontend Setup
+
+```bash
+cd frontend
+
 npm install
+
 npm run dev
-Frontend will run on http://localhost:5173.3. Backend SetupBashcd backend
+```
+
+The frontend will run at:
+
+http://localhost:5173
+
+### 3. Backend Setup
+
+Open another terminal and navigate to the backend directory:
+
+```bash
+cd backend
+
 pip install -r requirements.txt
+
 uvicorn app.main:app --reload
-Backend will run on http://127.0.0.1:8000API Documentation: http://127.0.0.1:8000/docs📊 Expected OutputThe system generates:Diabetes Risk ScoreRisk CategoryModel-wise Prediction ScoresPersonalized RecommendationsKey Risk Contributors🔒 DisclaimerThis project is intended for educational and research purposes only. The predictions generated by this system do not constitute a medical diagnosis and should not replace professional medical advice. Users are encouraged to consult qualified healthcare professionals for clinical decisions.🔮 Future EnhancementsExplainable AI (SHAP/LIME Integration)PDF Report GenerationUser Authentication & History TrackingCloud Model MonitoringMobile Application SupportReal-Time Health Data IntegrationAdvanced Risk Explainability Dashboard⭐ AcknowledgementsCDC BRFSS DatasetScikit-Learn CommunityXGBoost DevelopersTensorFlow TeamFastAPI FrameworkReact EcosystemDiabetes Risk Assessment System — Empowering Preventive Healthcare Through Artificial Intelligence
+```
+
+The backend will run at:
+
+http://127.0.0.1:8000
+
+### 4. API Documentation
+
+FastAPI interactive documentation:
+
+http://127.0.0.1:8000/docs
+
+---
+
+## 📊 Expected Output
+
+The system generates:
+
+- Diabetes Risk Score.
+- Risk Category.
+- Model-wise Prediction Scores.
+- Personalized Recommendations.
+- Key Risk Contributors.
+- Interactive Health Analytics.
+
+---
+
+## 🔒 Disclaimer
+
+This project is intended for educational and research purposes only.
+
+The predictions generated by this system are estimates based on available health indicators and do not constitute a medical diagnosis. The platform should not replace professional medical advice, diagnosis, or treatment.
+
+Users should consult qualified healthcare professionals for clinical decisions.
+
+---
+
+## 🔮 Future Enhancements
+
+- Explainable AI integration using SHAP or LIME.
+- PDF report generation.
+- User authentication and prediction history.
+- Cloud-based model monitoring.
+- Mobile application support.
+- Real-time health data integration.
+- Advanced risk explainability dashboard.
+
+---
+
+## ⭐ Acknowledgements
+
+- Centers for Disease Control and Prevention (CDC) – BRFSS Dataset.
+- Scikit-learn Community.
+- XGBoost Developers.
+- TensorFlow Team.
+- FastAPI Framework.
+- React Ecosystem.
+
+---
+
+**DiaRisk – Diabetes Risk Assessment System**
+
+*Empowering Preventive Healthcare Through Artificial Intelligence.*
